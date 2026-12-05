@@ -35,7 +35,7 @@ It was built for you, and its top mission is to protect your focus time by letti
 
 ## Status
 
-SilentDesk is under development. The current focus is GitHub: its pull requests and their status. Work on the other connectors comes later.
+SilentDesk is under active development and early stages. The current focus is GitHub: its pull requests and their status. Work on the other connectors comes later.
 
 ## Run the apps
 
